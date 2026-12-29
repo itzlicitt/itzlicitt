@@ -1,6 +1,4 @@
-## Hi there 👋
-
-# Hey, I'm itslicitt 👋
+## Hey, I'm itslicitt 👋
 
 Developer who enjoys building practical software and exploring technology.
 
